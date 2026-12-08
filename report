@@ -1,0 +1,18 @@
+LEARNER SUCCESS DESK – IMPORT REPORT
+Accepted records: 3
+Rejected records: 1
+
+ACCEPTED LEARNERS
+L102 | Benjamin van Wyk | Data | 82 | PASS | R250.00 | Follow-up: 2026-10-17
+L103 | Carla Molefe | Python | 57 | AT RISK | R250.00 | Follow-up: 2026-10-19
+L104 | Dineo Sibiya | Cloud | 60 | PASS | R500.00 | Follow-up: 2026-10-21
+
+REJECTED LEARNERS
+CSV line 2 (L101): Quiz mark must be a whole number, not text.
+
+PASS: 2
+AT RISK: 1
+Distinct programmes: Cloud, Data, Python
+Total fees for accepted learners: R1000.00
+Validated mark array count: 3; total: 199
+Final summary: report generated and read back successfully.
